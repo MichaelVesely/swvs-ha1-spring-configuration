@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      server:
+        webmvc:
+          routes:
+            - id: weather-data-service
+              uri: lb://weather-data-service
+              predicates:
+                - Path=/api/v1/weatherdata/**
+
+eureka:
+  client:
+    service-url:
+      defaultZone: "http://service-registry:8761/eureka/"
