@@ -18,3 +18,7 @@ eureka:
   client:
     service-url:
       defaultZone: "http://service-registry:8761/eureka/"
+
+jwt:
+  secret: Lxj8Zh6yFC0SM5KOdMxK/9yneS9r8aer2ZWoIqrQ2Hk=
+  expiration-ms: 3600000
