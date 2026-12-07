@@ -12,8 +12,7 @@ spring:
             - id: weather-data-service
               uri: lb://weather-data-service
               predicates:
-                - Path=/api/v1/weatherdata/**
-                - Path=/api/v1/users/**
+                - Path=/api/v1/**
 
 eureka:
   client:
